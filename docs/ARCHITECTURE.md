@@ -51,7 +51,7 @@ Keep each service behind a small interface. Tests replace `llm`, `embed` and `tr
 class LectureSearch(App):
     async def on_file(self, file: FileRef, ctx: Context) -> None: ...
     def routes(self) -> APIRouter: ...
-    def status(self) -> str: ...   # short text on the Home tile
+    def status(self) -> str: ...  # short text on the Home tile
 ```
 
 `ctx` gives the app its services, limited to its own data. The folder name must equal `id`.

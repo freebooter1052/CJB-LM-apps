@@ -44,16 +44,17 @@ docs/          Product, architecture, UX and sprint documents
 
 ## Commands
 
-These do not exist yet. Story S1-1 creates them; correct this table then if any differ.
+Run these from the repository root. If Windows doesn't recognize `uv`, type `py -3.12 -m uv` in its place. (`python -m uv` fails when `.venv` is active.)
 
 | Task | Command |
 |---|---|
 | Install backend | `uv sync` |
 | Run backend in development | `uv run python -m core.dev` |
 | Test | `uv run pytest` |
-| Lint and format | `uv run ruff check . && uv run ruff format .` |
-| Answer-quality check | `uv run python -m tests.evals.run` |
-| Run desktop app (Sprint 3) | `npm run tauri dev` inside `shell/` |
+| Lint | `uv run ruff check .` |
+| Format | `uv run ruff format .` |
+| Answer-quality check (from S1-5) | `uv run python -m tests.evals.run` |
+| Run desktop app (from Sprint 3) | `npm run tauri dev` inside `shell/` |
 
 ## Done means
 

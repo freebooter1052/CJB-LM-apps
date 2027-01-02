@@ -1,2 +1,31 @@
 # Private recordings and documents used for answer-quality checks
 tests/evals/private/
+
+# User data. The app keeps it in %LOCALAPPDATA%, these catch stray copies.
+/data/
+/models/
+chroma/
+*.db
+*.db-*
+*.sqlite3
+*.sqlite3-*
+*.log
+.env
+
+# Recordings are private by default. Only small test samples may be committed.
+*.mp3
+*.mp4
+*.wav
+!tests/fixtures/**
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Builds
+build/
+dist/
+node_modules/
+shell/src-tauri/target/
